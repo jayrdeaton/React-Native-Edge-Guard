@@ -1,6 +1,6 @@
 {
   "name": "@tastic/edge-guard",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "For games with touch controls near the edge of the screen: an opt-in guard that holds back the system's edge gestures, with an Expo config plugin and hook on iOS and immersive screen options on Android",
   "keywords": [
     "react-native",
